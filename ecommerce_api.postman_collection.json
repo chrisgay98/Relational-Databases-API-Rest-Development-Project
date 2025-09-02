@@ -1,0 +1,77 @@
+{
+	"info": {
+		"_postman_id": "8846b893-0126-4c00-bf78-10e4b34bf500",
+		"name": "E-commerce API.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48092783",
+		"_collection_link": "https://chrisiscool8996-3830376.postman.co/workspace/chris-Endever's-Workspace~e9544a1a-dbb0-4424-8564-f8898b3dd7ef/collection/48092783-8846b893-0126-4c00-bf78-10e4b34bf500?action=share&source=collection_link&creator=48092783"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"user_id\": 1 }\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/products",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"products"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.1.3 Python/3.10.6"
+						},
+						{
+							"key": "Date",
+							"value": "Tue, 02 Sep 2025 05:01:05 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "76"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"id\": 1,\n        \"price\": 49.99,\n        \"product_name\": \"Keyboard\"\n    }\n]"
+				}
+			]
+		}
+	]
+}
